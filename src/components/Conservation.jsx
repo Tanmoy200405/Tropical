@@ -10,7 +10,6 @@ const Conservation = () => {
 
   useEffect(() => {
     const ctx = gsap.context(() => {
-      // 1. Text Reveal Animation
       gsap.from(".conservation-text", {
         y: 100,
         opacity: 0,
@@ -23,7 +22,6 @@ const Conservation = () => {
         }
       });
 
-      // 2. Stats Counter Animation
       const stats = statsRef.current.querySelectorAll('.stat-number');
       stats.forEach(stat => {
         const value = parseInt(stat.innerText.replace(/[^0-9]/g, ''));
@@ -37,7 +35,6 @@ const Conservation = () => {
             start: "top 90%",
           },
           onUpdate: function() {
-            // Re-add the '+' or 'K+' suffix if needed
             if (stat.innerText.includes('K')) {
               stat.innerText = Math.floor(this.targets()[0].textContent) + 'K+';
             } else {
@@ -47,7 +44,6 @@ const Conservation = () => {
         });
       });
 
-      // 3. Mindblowing 3D Floating Image Animation
       gsap.fromTo(imageRef.current, 
         { rotateY: -30, rotateX: 10, scale: 0.8, x: 200, opacity: 0 },
         { 
@@ -67,7 +63,6 @@ const Conservation = () => {
         }
       );
 
-      // Subtle floating hover effect
       gsap.to(imageRef.current, {
         y: -30,
         duration: 3,
@@ -83,7 +78,6 @@ const Conservation = () => {
 
   return (
     <section ref={sectionRef} id="conservation" className="py-[30vh] px-[5vw] bg-jungle-deep relative overflow-hidden flex flex-col items-center">
-      {/* Decorative background glow */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[80vw] h-[80vw] bg-jungle-green/10 rounded-full blur-[120px] pointer-events-none" />
       
       <div className="max-w-[1400px] w-full grid grid-cols-1 lg:grid-cols-2 gap-24 items-center relative z-10">
@@ -122,7 +116,6 @@ const Conservation = () => {
               alt="Wildlife Conservation - Orangutan" 
               className="w-full h-full object-cover transition-transform duration-[3s] group-hover:scale-110"
             />
-            {/* Glassmorphism Overlay */}
             <div className="absolute inset-0 bg-gradient-to-t from-jungle-deep/80 to-transparent" />
             <div className="absolute bottom-12 left-12 right-12 p-8 backdrop-blur-xl bg-white/5 border border-white/10 rounded-xl transform-gpu translate-z-[50px] opacity-0 group-hover:opacity-100 transition-opacity duration-700">
               <p className="text-white text-sm font-inter font-light leading-relaxed">
@@ -131,7 +124,6 @@ const Conservation = () => {
             </div>
           </div>
           
-          {/* Decorative floating element */}
           <div className="absolute -top-12 -right-12 w-48 h-48 border border-jungle-green/20 rounded-full animate-spin-slow pointer-events-none" />
         </div>
       </div>

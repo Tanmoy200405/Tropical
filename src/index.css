@@ -1,32 +1,93 @@
 @import "tailwindcss";
 
 @theme {
-  --color-jungle-dark: #00211c;
-  --color-jungle-deep: #001512;
-  --color-jungle-accent: #a38d41;
-  --color-jungle-green: #358554;
-  --color-jungle-green-dark: #04392C;
-
   --font-jungle: "Jungle_Roar", sans-serif;
-  --font-righteous: "Righteous", cursive;
+  --font-righteous: "Righteous", sans-serif;
+  --font-dancing: "Dancing Script", cursive;
   --font-inter: "Inter", sans-serif;
-  --font-dancing: "Dancing Script", serif;
+  
+  --color-jungle-deep: #0a110d;
+  --color-jungle-dark: #0f1a14;
+  --color-jungle-green: #2d4f3c;
+  --color-jungle-accent: #c5a35e;
 }
 
 @font-face {
   font-family: 'Jungle_Roar';
-  src: url('https://s3-us-west-2.amazonaws.com/s.cdpn.io/127738/Jungle_Roar_Bold.ttf') format('truetype');
-  font-weight: 400;
-  font-display: swap;
+  src: url('https://fonts.cdnfonts.com/s/94314/JungleRoar-Regular.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
 }
 
-body {
-  @apply bg-jungle-dark text-jungle-accent font-righteous antialiased;
-  margin: 0;
-  overflow-x: hidden;
+:root {
+  background-color: #0a110d;
+  color: white;
 }
 
-.st-green-dark { fill: #04392C; }
-.st-green-mid { fill: #1D674B; }
-.st-green-light { fill: #358554; }
-.st-accent { fill: #A38D41; }
+html.lenis {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+.st-green-light { fill: #3d6b52; }
+.st-green-mid { fill: #2d4f3c; }
+.st-green-dark { fill: #1a2e23; }
+.st-accent { fill: #c5a35e; }
+
+@keyframes spin-slow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.animate-spin-slow {
+  animation: spin-slow 12s linear infinite;
+}
+
+.perspective-2000 {
+  perspective: 2000px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.translate-z-100 {
+  transform: translateZ(100px);
+}
+
+.translate-z-200 {
+  transform: translateZ(200px);
+}
+
+::selection {
+  background: #c5a35e;
+  color: #0a110d;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a110d;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2d4f3c;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #c5a35e;
+}

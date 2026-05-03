@@ -7,7 +7,6 @@ const Hero = () => {
   const titleRef = useRef(null);
 
   useEffect(() => {
-    // 1. Initial Entry Animation (Plays on Load)
     const entryTl = gsap.timeline({
       defaults: { ease: "power4.out" }
     });
@@ -25,7 +24,6 @@ const Hero = () => {
       { scale: 1, opacity: 1, y: 0, duration: 2.5 }, 0.5
     );
 
-    // 2. Scroll-Driven Parting (Takes over as you scroll)
     const scrollTl = gsap.timeline({
       scrollTrigger: {
         trigger: sectionRef.current,

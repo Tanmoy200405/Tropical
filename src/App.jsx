@@ -41,7 +41,6 @@ function App() {
 
     imgLoad.on('always', handleLoadComplete);
 
-    // Safety timeout: force open after 5 seconds if images are slow
     const safetyTimeout = setTimeout(handleLoadComplete, 5000);
 
     return () => {
@@ -53,7 +52,6 @@ function App() {
 
   return (
     <div className={`bg-jungle-dark min-h-screen ${isLoading ? 'cursor-wait' : ''}`}>
-      {/* Loading Overlay */}
       {isLoading && (
         <div className="fixed inset-0 z-[3000] bg-jungle-deep flex justify-center items-center">
           <div className="flex flex-col items-center gap-4">

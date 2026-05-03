@@ -8,7 +8,6 @@ const GalleryItem = ({ title, description, image, aspectRatio, index }) => {
   const innerRef = useRef(null);
   const imgRef = useRef(null);
 
-  // Constants for the dramatic physical 3D effect
   const ry = useRef(MathUtils.getRandomFloat(-0.6, 0.6));
   const rz = useRef(MathUtils.getRandomFloat(-0.2, 0.2));
   const rotationValue = useRef(Number(MathUtils.getRandomFloat(-40, -30)));
@@ -17,7 +16,6 @@ const GalleryItem = ({ title, description, image, aspectRatio, index }) => {
     if (!itemRef.current) return;
 
     const ctx = gsap.context(() => {
-      // 3D Card Tumble
       gsap.fromTo(innerRef.current,
         { 
           rotateX: -rotationValue.current,
@@ -65,14 +63,12 @@ const GalleryItem = ({ title, description, image, aspectRatio, index }) => {
           />
         </div>
         
-        {/* Responsive, Non-Overlapping Title */}
         <div className="absolute top-[40%] left-1/2 -translate-x-1/2 -translate-y-1/2 translate-z-[150px] w-full text-center pointer-events-none px-4">
           <h2 className="font-jungle text-[clamp(2.5rem,8vw,5.5rem)] m-0 uppercase text-white drop-shadow-[0_10px_20px_rgba(0,0,0,0.8)] leading-tight">
             {title}
           </h2>
         </div>
 
-        {/* Description: Positioned below with breathing room */}
         <div className="mt-16 text-center translate-z-[80px] px-6">
           <p className="font-inter font-light text-sm md:text-base text-jungle-accent/80 leading-relaxed max-w-[320px] mx-auto tracking-wide">
             {description}
