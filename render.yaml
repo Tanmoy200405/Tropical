@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: tropica-cinematic
+    env: static
+    buildCommand: npm run build
+    publishDir: dist
+    headers:
+      - path: /*
+        headers:
+          - key: Cache-Control
+            value: public, max-age=31536000, immutable
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html

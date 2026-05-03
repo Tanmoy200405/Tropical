@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme {
+  --color-jungle-dark: #00211c;
+  --color-jungle-deep: #001512;
+  --color-jungle-accent: #a38d41;
+  --color-jungle-green: #358554;
+  --color-jungle-green-dark: #04392C;
+
+  --font-jungle: "Jungle_Roar", sans-serif;
+  --font-righteous: "Righteous", cursive;
+  --font-inter: "Inter", sans-serif;
+  --font-dancing: "Dancing Script", serif;
+}
+
+@font-face {
+  font-family: 'Jungle_Roar';
+  src: url('https://s3-us-west-2.amazonaws.com/s.cdpn.io/127738/Jungle_Roar_Bold.ttf') format('truetype');
+  font-weight: 400;
+  font-display: swap;
+}
+
+body {
+  @apply bg-jungle-dark text-jungle-accent font-righteous antialiased;
+  margin: 0;
+  overflow-x: hidden;
+}
+
+.st-green-dark { fill: #04392C; }
+.st-green-mid { fill: #1D674B; }
+.st-green-light { fill: #358554; }
+.st-accent { fill: #A38D41; }
