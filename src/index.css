@@ -14,9 +14,11 @@
 
 @font-face {
   font-family: 'Jungle_Roar';
-  src: url('https://fonts.cdnfonts.com/s/94314/JungleRoar-Regular.woff') format('woff');
+  src: url('https://db.onlinewebfonts.com/t/2c89f5573489849206b83f06e5726245.woff2') format('woff2'),
+       url('https://fonts.cdnfonts.com/s/94314/JungleRoar-Regular.woff') format('woff');
   font-weight: normal;
   font-style: normal;
+  font-display: swap;
 }
 
 :root {
