@@ -112,8 +112,8 @@ const Conservation = () => {
             className="relative aspect-[4/5] rounded-lg overflow-hidden shadow-[0_50px_100px_rgba(0,0,0,0.8)] transform-gpu preserve-3d group"
           >
             <img 
-              src="https://images.unsplash.com/photo-1534067783941-51c9c23ecefd?auto=format&fit=crop&q=80&w=2000" 
-              alt="Wildlife Conservation - Orangutan" 
+              src="/animals/conservation.png" 
+              alt="Wildlife Conservation - Rainforest Ecosystem" 
               className="w-full h-full object-cover transition-transform duration-[3s] group-hover:scale-110"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-jungle-deep/80 to-transparent" />

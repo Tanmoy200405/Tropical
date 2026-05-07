@@ -69,10 +69,14 @@ const GalleryItem = ({ title, description, image, aspectRatio, index }) => {
           </h2>
         </div>
 
-        <div className="mt-16 text-center translate-z-[80px] px-6">
-          <p className="font-inter font-light text-sm md:text-base text-jungle-accent/80 leading-relaxed max-w-[320px] mx-auto tracking-wide">
+        <div className="mt-16 text-center translate-z-[80px] px-6 flex flex-col items-center">
+          <p className="font-inter font-light text-sm md:text-base text-jungle-accent/80 leading-relaxed max-w-[320px] mx-auto tracking-wide mb-8">
             {description}
           </p>
+          <button className="group/btn relative px-8 py-3 overflow-hidden border border-jungle-accent/20 transition-all duration-500 hover:border-jungle-accent">
+            <span className="relative z-10 text-[10px] uppercase tracking-[0.4em] text-jungle-accent group-hover/btn:text-jungle-deep transition-colors duration-500 font-bold">View Archive</span>
+            <div className="absolute inset-0 bg-jungle-accent translate-y-full group-hover/btn:translate-y-0 transition-transform duration-500 ease-expo" />
+          </button>
         </div>
       </div>
     </div>

@@ -78,9 +78,37 @@ const Hero = () => {
             <use xlinkHref="#leaf-path-1" className="small-leaf st-green-light" x="800" y="600" transform="scale(0.2)"/>
           </svg>
         </div>
-        <div ref={titleRef} className="absolute inset-0 flex flex-col justify-center items-center z-10">
-          <h2 className="font-jungle text-[clamp(4rem,20vw,15rem)] text-jungle-accent m-0 leading-[0.7] drop-shadow-2xl">TROPICA</h2>
-          <p className="font-dancing text-[clamp(1.2rem,4vw,3rem)] text-white mt-8 tracking-[0.2em] uppercase opacity-80">Cinematic Botanical Journey</p>
+        <div ref={titleRef} className="absolute inset-0 flex flex-col justify-center items-center z-10 px-6">
+          <span className="text-jungle-accent uppercase tracking-[1em] text-[10px] md:text-xs mb-6 opacity-60">Professional Showcase</span>
+          <h2 className="font-jungle text-[clamp(4rem,18vw,12rem)] text-white m-0 leading-[0.8] text-center">
+            TROPICA <br />
+            <span className="text-jungle-accent">ARCHIVES</span>
+          </h2>
+          <p className="max-w-2xl text-center font-inter text-[clamp(0.8rem,1.5vw,1.2rem)] text-white/60 mt-12 leading-relaxed tracking-wide">
+            A curated digital exploration through the world's most endangered ecosystems. 
+            Blending high-fidelity photography with immersive cinematic storytelling.
+          </p>
+          
+          <div className="flex gap-6 mt-16">
+            <button 
+              onClick={() => {
+                const el = document.getElementById('explore');
+                if (el) el.scrollIntoView({ behavior: 'smooth' });
+              }}
+              className="px-10 py-4 bg-jungle-accent text-jungle-deep uppercase tracking-[0.3em] text-[10px] font-bold hover:scale-105 transition-transform duration-500"
+            >
+              Explore Projects
+            </button>
+            <button 
+              onClick={() => {
+                const el = document.getElementById('about');
+                if (el) el.scrollIntoView({ behavior: 'smooth' });
+              }}
+              className="px-10 py-4 border border-white/20 text-white uppercase tracking-[0.3em] text-[10px] font-bold hover:bg-white hover:text-jungle-deep transition-all duration-500"
+            >
+              The Vision
+            </button>
+          </div>
         </div>
       </section>
     </div>

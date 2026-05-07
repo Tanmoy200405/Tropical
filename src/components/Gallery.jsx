@@ -5,37 +5,37 @@ const animals = [
   {
     title: "Black Jaguar",
     description: "The apex predator of the Amazon. Known for its melanistic coat, this elusive cat symbolizes the shadow and power of the deep jungle.",
-    image: "https://images.unsplash.com/photo-1534188753412-3e26d0d61c56?auto=format&fit=crop&q=80&w=2000",
+    image: "/animals/jaguar.png",
     aspectRatio: "1/1.2"
   },
   {
     title: "Mountain Gorilla",
     description: "Found in the volcanic slopes of Rwanda, these gentle giants represent the soul of the African rainforest.",
-    image: "https://images.unsplash.com/photo-1544393699-52e1e9444b0f?auto=format&fit=crop&q=80&w=2000",
+    image: "/animals/gorilla.png",
     aspectRatio: "1/1.4"
   },
   {
     title: "Scarlet Macaw",
     description: "A burst of primary colors against the emerald canopy. These intelligent birds are the vibrant messengers of the tropical sun.",
-    image: "https://images.unsplash.com/photo-1552728089-57bdde30ebe3?auto=format&fit=crop&q=80&w=2000",
+    image: "/animals/macaw.png",
     aspectRatio: "1/1"
   },
   {
     title: "Bengal Tiger",
     description: "The fire of the Indian mangroves. Every stripe is a unique signature of evolution, a masterclass in stealth.",
-    image: "https://images.unsplash.com/photo-1561731216-c3a4d99437d5?auto=format&fit=crop&q=80&w=2000",
+    image: "/animals/tiger.png",
     aspectRatio: "1/1.5"
   },
   {
     title: "Clouded Leopard",
     description: "A ghost of the Himalayan foothills. Its distinctive large 'clouds' provide perfect camouflage.",
-    image: "https://images.unsplash.com/photo-1547407139-3c921a66005c?auto=format&fit=crop&q=80&w=2000",
+    image: "/animals/leopard.png",
     aspectRatio: "1/1.2"
   },
   {
     title: "Snow Lynx",
     description: "The light-footed hunter of the frozen peaks. A testament to nature's ability to adapt and thrive.",
-    image: "https://images.unsplash.com/photo-1518018335017-d7488960012e?auto=format&fit=crop&q=80&w=2000",
+    image: "/animals/lynx.png",
     aspectRatio: "1/1.3"
   }
 ];

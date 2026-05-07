@@ -10,6 +10,8 @@
   --color-jungle-dark: #0f1a14;
   --color-jungle-green: #2d4f3c;
   --color-jungle-accent: #c5a35e;
+  
+  --ease-expo: cubic-bezier(0.19, 1, 0.22, 1);
 }
 
 @font-face {
